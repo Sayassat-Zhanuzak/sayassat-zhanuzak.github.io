@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sayassat — Robotics Engineering student at Kazakh-British Technical University. Projects, experience, skills, and achievements.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Sayassat | Robotics Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">Sayassat<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">ROBOTICS ENGINEERING STUDENT · ALMATY, KAZAKHSTAN</p>
+      <h1>Hi, I’m Sayassat.</h1>
+      <p class="hero-text">I study Robotics Engineering at <strong>Kazakh-British Technical University (KBTU)</strong>. I’m interested in robot kinematics, control systems, and building practical engineering solutions that connect mathematics, software, and hardware.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">View my projects</a>
+        <a class="button secondary" href="#contact">Contact me</a>
+      </div>
+      <div class="quick-facts">
+        <span class="fact"><strong>3.82 / 4.00</strong><span>GPA</span></span>
+        <span class="fact"><strong>KBTU</strong><span>Robotics Engineering</span></span>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about me</h2></div>
+      <div class="section-body about-copy">
+        <p>I’m an engineering student interested in understanding how robotic systems work — from mathematical models and control algorithms to electronics and physical implementation.</p>
+        <p>My recent work has included a vision-guided pick-and-place robot, robot kinematics, embedded servo control, computer vision, and CAD coursework. I enjoy problems that require both analytical thinking and practical experimentation.</p>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading"><p class="eyebrow">02 / SELECTED WORK</p><h2>Projects</h2></div>
+      <div class="section-body card-grid">
+        <article class="card">
+          <p class="card-type">TEAM PROJECT · IN DEVELOPMENT</p>
+          <h3>Vision-Guided Pick-and-Place Robot</h3>
+          <p>A mobile robot with a two-link manipulator and gripper, designed to identify objects and perform pick-and-place tasks.</p>
+          <p><strong>My contribution:</strong> Manipulator kinematics, coordinate transformations, and ROS 2 control integration. The system uses a Raspberry Pi for high-level processing and an ESP32 to control the servos.</p>
+          <div class="tags"><span>Inverse Kinematics</span><span>ROS 2</span><span>Computer Vision</span><span>ESP32</span></div>
+        </article>
+        <article class="card">
+          <p class="card-type">COMPUTER VISION · DEVELOPMENT</p>
+          <h3>Depth-Based Object Localization</h3>
+          <p>Exploring how depth-camera measurements can be used to obtain 3D object coordinates for robotic manipulation.</p>
+          <p><strong>Technical focus:</strong> Depth measurements and coordinate transformations between camera and robot reference frames. The complete grasping pipeline has not yet been validated.</p>
+          <div class="tags"><span>Intel RealSense</span><span>Depth Sensing</span><span>3D Coordinates</span></div>
+        </article>
+
+        <article class="card">
+          <p class="card-type">MACHINE LEARNING · GROUP PROJECT</p>
+          <h3>Implementation and Comparison of Machine Learning Algorithms on a Real Dataset</h3>
+          <p>Used the UCI Student Performance dataset to predict final grades in Mathematics and Portuguese. Implemented and compared Linear Regression, Decision Tree, Support Vector Regression, and K-Nearest Neighbours.</p>
+          <p><strong>Key finding:</strong> SVR performed best on Mathematics (RMSE 4.47), while Linear Regression performed best on Portuguese (RMSE 2.96). Overall predictive performance was modest because the selected features had weak relationships with final grades.</p>
+          <div class="tags"><span>Python</span><span>Regression</span><span>Model Evaluation</span><span>Scikit-learn</span></div>
+          <div class="project-links">
+            <a class="project-link" href="machine-learning-algorithm-comparison-report.pdf" target="_blank" rel="noreferrer">Read project report (PDF) ↗</a>
+            <a class="project-link" href="https://github.com/Sayassat-Zhanuzak/Intro-to-Machine-Learning-Project" target="_blank" rel="noreferrer">View repository ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <p class="card-type">ROBOTICS · GITHUB PROJECT</p>
+          <h3>Autonomous Light-Following Robot with PD Control</h3>
+          <p>Designed an ESP32-based phototaxis robot using two photoresistors to detect light direction, DC motors for differential drive, and an ultrasonic sensor for obstacle detection.</p>
+          <p><strong>Control approach:</strong> Implemented PD control with gain scheduling and sensor averaging. The report's experiments found that full PID control performed better overall than PD.</p>
+          <div class="tags"><span>ESP32</span><span>PD / PID Control</span><span>Embedded Robotics</span></div>
+          <div class="project-links">
+            <a class="project-link" href="light-following-robot-report.pdf" target="_blank" rel="noreferrer">Read project report (PDF) ↗</a>
+            <a class="project-link" href="https://github.com/Sayassat-Zhanuzak/Autonomous-Light-Following-Robot-with-PD-Control" target="_blank" rel="noreferrer">View repository ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <p class="card-type">CAD / REVERSE ENGINEERING COURSEWORK</p>
+          <h3>Reverse Engineering & KUKA Robot CAD</h3>
+          <p>Coursework involving reverse engineering, 3D scanning, CAD modelling, and technical drawings of an industrial KUKA robot.</p>
+          <p><strong>Tools and topics:</strong> Fusion 360, AutoCAD, 3D modelling, assemblies, and engineering documentation.</p>
+          <div class="tags"><span>Fusion 360</span><span>AutoCAD</span><span>Technical Drawings</span></div>
+        </article>
+      </div>
+      <div class="github-link"><p>More code and coursework can be found on my GitHub.</p><a href="https://github.com/Sayassat-Zhanuzak" target="_blank" rel="noreferrer">Visit GitHub profile ↗</a></div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-heading"><p class="eyebrow">03 / EXPERIENCE</p><h2>Education & experience</h2></div>
+      <div class="section-body timeline">
+        <article class="timeline-item"><p class="timeline-label">EDUCATION · CURRENT</p><div><h3>Kazakh-British Technical University</h3><p>Robotics Engineering student. Relevant areas of study include robotics, kinematics, control systems, programming, electronics, and computer-aided design.</p></div></article>
+        <article class="timeline-item"><p class="timeline-label">1-MONTH INTERNSHIP</p><div><h3>Astana Motors Manufacturing Kazakhstan</h3><p>Gained first-hand exposure to automotive manufacturing, production-line operations, and industrial robots. The internship helped connect classroom concepts in robotics and automation with real manufacturing processes.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="achievements">
+      <div class="section-heading"><p class="eyebrow">04 / ACHIEVEMENTS</p><h2>ICPC</h2></div>
+      <div class="section-body">
+        <article class="achievement-card">
+          <div>
+            <p class="card-type">2025 · INTERNATIONAL COLLEGIATE PROGRAMMING CONTEST</p>
+            <h3>ICPC Kazakhstan</h3>
+            <ul class="achievement-list">
+              <li><strong>Qualified to Regional Contest</strong> — Kazakhstan Qualification, October 26, 2025</li>
+              <li><strong>Honorable Mention</strong> — Kazakhstan Regional Contest, November 15, 2025</li>
+            </ul>
+            <p class="small-note">Both certificates list Sayassat Zhanuzak as a member of team GPA Grind, representing Kazakh-British Technical University.</p>
+            <div class="certificate-links">
+              <a href="icpc-kazakhstan-qualification-2025.pdf" target="_blank" rel="noreferrer">View qualification certificate (PDF) ↗</a>
+              <a href="icpc-kazakhstan-regional-2025.pdf" target="_blank" rel="noreferrer">View regional certificate (PDF) ↗</a>
+            </div>
+          </div>
+          <div class="icpc-mark" aria-hidden="true">ICPC</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="eyebrow">05 / SKILLS</p><h2>Technical skills</h2></div>
+      <div class="section-body skills-grid">
+        <div><h3>Programming</h3><p>Python · C++ · ROS 2 · Linux · Git</p></div>
+        <div><h3>Robotics & control</h3><p>Robot kinematics · Inverse kinematics · Control theory · MATLAB · Gazebo</p></div>
+        <div><h3>Electronics & embedded</h3><p>ESP32 · Arduino · Servo control · Microcontrollers · PCB design (learning)</p></div>
+        <div><h3>Engineering foundations</h3><p>Linear algebra · Calculus · Differential equations · CAD · Fusion 360 · AutoCAD</p></div>
+      </div>
+      <p class="small-note skills-note">This list includes tools and topics I have studied or used; it does not imply professional-level mastery of every item.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">06 / CONTACT</p>
+      <h2>Let’s connect.</h2>
+      <p>If you’re interested in robotics, control systems, embedded engineering, or collaborative technical projects, feel free to reach out.</p>
+      <div class="contact-links"><a href="https://github.com/Sayassat-Zhanuzak" target="_blank" rel="noreferrer">GitHub ↗</a><a href="mailto:sayassat.zhanuzak@gmail.com">Email ↗</a></div>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> Sayassat</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
